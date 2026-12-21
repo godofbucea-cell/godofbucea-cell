@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250" role="img" aria-label="程序设计竞赛奖项">
+<rect x="1" y="1" width="1098" height="248" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="550.0" y="46" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#24292f">程序设计竞赛</text>
+<rect x="28.0" y="68" width="196.0" height="156" rx="12" fill="#ffffff" stroke="#d4a72c" stroke-width="2"/>
+<text x="126.0" y="104" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" fill="#57606a">ICPC 亚洲区域赛</text>
+<text x="126.0" y="130" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" fill="#57606a">南昌</text>
+<text x="126.0" y="180" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="700" fill="#9a6700">金奖</text>
+<rect x="240.0" y="68" width="196.0" height="156" rx="12" fill="#ffffff" stroke="#d4a72c" stroke-width="2"/>
+<text x="338.0" y="104" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" fill="#57606a">ICPC 全国邀请赛</text>
+<text x="338.0" y="130" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" fill="#57606a">武汉</text>
+<text x="338.0" y="180" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="700" fill="#9a6700">金奖</text>
+<rect x="452.0" y="68" width="196.0" height="156" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="550.0" y="104" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" fill="#57606a">ICPC 亚洲区域赛</text>
+<text x="550.0" y="130" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" fill="#57606a">上海</text>
+<text x="550.0" y="180" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="700" fill="#57606a">银奖</text>
+<rect x="664.0" y="68" width="196.0" height="156" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="762.0" y="104" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" fill="#57606a">CCPC 全国总决赛</text>
+<text x="762.0" y="130" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" fill="#57606a">荆州</text>
+<text x="762.0" y="180" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="700" fill="#57606a">银奖</text>
+<rect x="876.0" y="68" width="196.0" height="156" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="974.0" y="104" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" fill="#57606a">CCPC 北京市赛</text>
+<text x="974.0" y="130" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" fill="#57606a">北京</text>
+<text x="974.0" y="180" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="700" fill="#57606a">银奖</text>
+</svg>
