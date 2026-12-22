@@ -53,7 +53,7 @@ Vue 3 + Flask + YOLOv8 实时识别
 - 🥇 **ICPC 亚洲区域赛（南昌）** 金奖
 - 🥇 **ICPC 全国邀请赛（武汉）** 金奖
 - 🥈 **ICPC 亚洲区域赛（上海）** 银奖
-- 🥈 **CCPC 全国总决赛（荆州）** 银奖
+- 🥈 **CCPC 区域赛（荆州）** 银奖
 - 🥈 **CCPC 北京市赛** 银奖
 
 </td>
@@ -64,7 +64,7 @@ Vue 3 + Flask + YOLOv8 实时识别
   <a href="https://github.com/godofbucea-cell/godofbucea-cell/blob/main/Awards.md">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/contest-dark.svg" />
-      <img src="images/contest-light.svg" alt="程序设计竞赛：ICPC 亚洲区域赛南昌金奖、ICPC 全国邀请赛武汉金奖、ICPC 亚洲区域赛上海银奖、CCPC 全国总决赛荆州银奖、CCPC 北京市赛银奖" width="100%" />
+      <img src="images/contest-light.svg" alt="程序设计竞赛：ICPC 亚洲区域赛南昌金奖、ICPC 全国邀请赛武汉金奖、ICPC 亚洲区域赛上海银奖、CCPC 区域赛荆州银奖、CCPC 北京市赛银奖" width="100%" />
     </picture>
   </a>
 </p>

@@ -5,7 +5,7 @@
     <li>🥇 ICPC 亚洲区域赛（南昌）<strong>金奖</strong></li>
     <li>🥇 ICPC 全国邀请赛（武汉）<strong>金奖</strong> · C 题最快解题奖</li>
     <li>🥈 ICPC 亚洲区域赛（上海）<strong>银奖</strong></li>
-    <li>🥈 CCPC 全国总决赛（荆州）<strong>银奖</strong></li>
+    <li>🥈 CCPC 区域赛（荆州）<strong>银奖</strong></li>
     <li>🥈 CCPC 北京市赛 <strong>银奖</strong> · L 题最快解题奖</li>
   </ul>
   <p>机器人、人工智能等其他竞赛见下方。</p>
@@ -43,7 +43,7 @@
     <a href="images/shanghai-board.jpg"><img src="images/shanghai-board.jpg" width="480" alt="上海站正式队伍榜" /></a>
   </p>
 
-  <h3>第 12 届 CCPC 全国总决赛（荆州）银奖</h3>
+  <h3>第 12 届 CCPC 区域赛（荆州）银奖</h3>
   <p>队伍 96choke，北京建筑大学。2026 年 11 月 15 日，长江大学。正式队伍榜第 69 名，5 题，罚时 634。</p>
   <p>外榜：<a href="https://board.xcpcio.com/ccpc/12th/jingzhou">XCPCIO 荆州站正式赛榜单</a></p>
   <p>
