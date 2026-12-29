@@ -33,10 +33,10 @@
 动力学与高精度闭环控制
 
 **[具身分拣机器人](https://github.com/godofbucea-cell/garbage-sorting-system)**  
-YOLOv5 垃圾分类分拣
+YOLO26n 垃圾分类分拣
 
 **[垃圾分类智能识别平台](https://github.com/godofbucea-cell/garbage-classification-web)**  
-Vue 3 + Flask + YOLOv8 实时识别
+Vue 3 + Flask + YOLO26m 实时识别
 
 **[精创 405 竞赛工作室门户](https://github.com/godofbucea-cell/jingchuang405-portal)**  
 全栈 Web / CMS
