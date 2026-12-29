@@ -16,11 +16,12 @@
   <hr />
 
   <h3>「华为杯」第 51 届 ICPC 国际大学生程序设计竞赛亚洲区域赛（南昌）金奖</h3>
-  <p>队伍 96choke，北京建筑大学。正式队伍榜第 40 名，5 题，罚时 724。区域赛证书尚未发放。</p>
+  <p>队伍 96choke，北京建筑大学。正式队伍榜第 40 名，5 题，罚时 724。</p>
   <p>外榜：<a href="https://board.xcpcio.com/icpc/51st/nanchang">XCPCIO 南昌站正式赛榜单</a></p>
   <p>
-    <a href="images/nanchang-gold.jpg"><img src="images/nanchang-gold.jpg" width="240" alt="南昌站金奖奖牌" /></a>
-    <a href="images/nanchang-board.jpg"><img src="images/nanchang-board.jpg" width="480" alt="南昌站正式队伍榜" /></a>
+    <a href="images/nanchang-gold.jpg"><img src="images/nanchang-gold.jpg" width="220" alt="南昌站金奖奖牌" /></a>
+    <a href="images/nanchang-cert.jpg"><img src="images/nanchang-cert.jpg" width="340" alt="南昌站金奖队伍证书" /></a>
+    <a href="images/nanchang-personal-cert.jpg"><img src="images/nanchang-personal-cert.jpg" width="340" alt="南昌站金奖个人证书" /></a>
   </p>
 
   <h3>2026 ICPC China 全国邀请赛（武汉）金奖、C 题最快解题奖</h3>
@@ -36,11 +37,12 @@
   </p>
 
   <h3>「华为杯」第 51 届 ICPC 国际大学生程序设计竞赛亚洲区域赛（上海）银奖</h3>
-  <p>队伍 96choke，北京建筑大学。正式队伍榜显示第 65 名，5 题，罚时 574。区域赛证书尚未发放。</p>
+  <p>队伍 96choke，北京建筑大学。正式队伍榜显示第 65 名，5 题，罚时 574。</p>
   <p>外榜：<a href="https://board.xcpcio.com/icpc/51st/shanghai">XCPCIO 上海站正式赛榜单</a></p>
   <p>
-    <a href="images/shanghai-silver.jpg"><img src="images/shanghai-silver.jpg" width="240" alt="上海站银奖奖牌" /></a>
-    <a href="images/shanghai-board.jpg"><img src="images/shanghai-board.jpg" width="480" alt="上海站正式队伍榜" /></a>
+    <a href="images/shanghai-silver.jpg"><img src="images/shanghai-silver.jpg" width="220" alt="上海站银奖奖牌" /></a>
+    <a href="images/shanghai-cert.jpg"><img src="images/shanghai-cert.jpg" width="340" alt="上海站银奖队伍证书" /></a>
+    <a href="images/shanghai-personal-cert.jpg"><img src="images/shanghai-personal-cert.jpg" width="340" alt="上海站银奖个人证书" /></a>
   </p>
 
   <h3>第 12 届 CCPC 全国区域赛（荆州）银奖</h3>
